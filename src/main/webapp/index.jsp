@@ -1,7 +1,15 @@
 <%@ page contentType="text/html; charset=UTF-8" %>
+
 <html>
+
 <head>
     <title>Заказ пиццы</title>
+
+    <%
+        String theme = (String) session.getAttribute("theme");
+        if (theme == null) theme = "light";
+    %>
+    <link rel="stylesheet" href="css/<%=theme%>.css">
 </head>
 <body>
 <h2>Заказ пиццы</h2>
